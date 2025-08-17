@@ -1,7 +1,5 @@
-body{
-            width: 1200px;
-            margin: 0 auto;
-        }
+
+
         .weather-wrapper{
             display: flex;
             justify-content: center;
@@ -10,8 +8,8 @@ body{
             background: linear-gradient(#3b8beb, #6ec6ff);
             border-radius: 10px;
             max-width: 300px;
-            margin: auto;
-            margin-top: 20px;
+            height: auto;
+            margin: 20px auto;
         }
         #weather-widget {
             display: flex;
